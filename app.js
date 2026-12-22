@@ -334,11 +334,11 @@
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-  // ---- 6. REAL CAFE PHOTO LIGHTBOX ----
+  // ---- 6. REAL CAFE PHOTO & 35MM FILM LIGHTBOX ----
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lbImg');
   const lbCap = document.getElementById('lbCap');
-  document.querySelectorAll('.cs-cell').forEach((cell) => {
+  document.querySelectorAll('.cs-cell, .film-item').forEach((cell) => {
     cell.addEventListener('click', () => {
       lbImg.src = cell.dataset.full;
       lbCap.textContent = cell.dataset.cap || '';
