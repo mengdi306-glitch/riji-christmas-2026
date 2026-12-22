@@ -348,7 +348,6 @@
 
   // ---- 7. BESPOKE FRENCH WINE LABEL CANVAS RENDERER (1080x1440 RETINA) ----
   const qrImg = new Image();
-  qrImg.crossOrigin = 'anonymous';
   let qrReady = false;
   qrImg.onload = () => {
     qrReady = true;
@@ -358,13 +357,15 @@
 
   function wrapChineseText(ctx, text, x, y, maxW, lineH) {
     const chars = Array.from(text);
+    const noStart = new Set(['」', '。', '，', '、', '！', '？', '；', '：', '）']);
     let line = '';
     let cy = y;
     for (let i = 0; i < chars.length; i++) {
-      const test = line + chars[i];
-      if (ctx.measureText(test).width > maxW && line.length > 0) {
+      const ch = chars[i];
+      const test = line + ch;
+      if (ctx.measureText(test).width > maxW && line.length > 0 && !noStart.has(ch)) {
         ctx.fillText(line, x, cy);
-        line = chars[i];
+        line = ch;
         cy += lineH;
       } else {
         line = test;
