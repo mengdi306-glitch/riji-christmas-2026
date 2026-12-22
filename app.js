@@ -70,6 +70,28 @@
     ta.remove();
   }
 
+  // ---- 1.5 EXACT 0.0px DOOR ALIGNMENT ACROSS ALL SCREEN ASPECT RATIOS ----
+  function syncDoorArt() {
+    const stage = document.getElementById('doorStage');
+    const art = stage && stage.querySelector('.art-lock');
+    if (!stage || !art) return;
+    const sw = stage.clientWidth || window.innerWidth;
+    const sh = stage.clientHeight || window.innerHeight;
+    const imgRatio = 607 / 1080;
+    let w, h;
+    if (sw / sh > imgRatio) {
+      w = sw + 2;
+      h = w / imgRatio;
+    } else {
+      h = sh + 2;
+      w = h * imgRatio;
+    }
+    art.style.width = Math.ceil(w) + 'px';
+    art.style.height = Math.ceil(h) + 'px';
+  }
+  syncDoorArt();
+  window.addEventListener('resize', syncDoorArt);
+
   // ---- 2. LIVE WINTER SNOW CANVAS ON DOOR OVERLAY ----
   function initSnow() {
     const canvas = document.getElementById('snowCanvas');
