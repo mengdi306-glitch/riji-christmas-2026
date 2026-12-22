@@ -266,7 +266,7 @@
     return { start, toggle };
   })();
 
-  // ---- 4. 3D DOOR OPENING SEQUENCE ----
+  // ---- 4. HAUTE-COUTURE LACE ENVELOPE OPENING SEQUENCE ----
   let doorOpened = false;
   function openDoor() {
     if (doorOpened) return;
@@ -282,15 +282,18 @@
       overlay.classList.add('gone');
       audioBtn.classList.remove('hidden');
       if (stopSnow) stopSnow();
-      // Trigger hero reveal immediately
       document.querySelectorAll('.reveal').forEach((el, idx) => {
         if (idx === 0) el.classList.add('in');
       });
-    }, 1250);
+    }, 950);
   }
 
-  document.getElementById('doorTrigger').addEventListener('click', openDoor);
-  document.getElementById('doorBtn').addEventListener('click', openDoor);
+  const doorTrigger = document.getElementById('doorTrigger');
+  if (doorTrigger) doorTrigger.addEventListener('click', openDoor);
+  const doorStageEl = document.getElementById('doorStage');
+  if (doorStageEl) doorStageEl.addEventListener('click', openDoor);
+  const doorBtnEl = document.getElementById('doorBtn');
+  if (doorBtnEl) doorBtnEl.addEventListener('click', (e) => { e.stopPropagation(); openDoor(); });
 
   // Also allow gentle swipe horizontally across the door to push it open
   let touchStartX = null;

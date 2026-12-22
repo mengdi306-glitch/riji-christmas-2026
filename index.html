@@ -4,64 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="format-detection" content="telephone=no" />
-  <title>日剂·此在心理｜12.25 不赶场的热红酒奇幻夜</title>
-  <meta name="description" content="12月25日晚7点，在杭州市丰潭路257号「日剂·此在心理」，为你留了一杯热红酒、一间手作姜饼屋和一部温暖的圣诞电影。" />
-  <meta property="og:title" content="日剂·此在心理｜12.25 不赶场的热红酒奇幻夜" />
-  <meta property="og:description" content="轻推木门，进来喝杯热的。热红酒交换礼物 · 姜饼屋DIY · 圣诞剧场 · 含入店一键导航" />
-  <meta property="og:image" content="assets/photos/mood_cheers.jpg" />
+  <title>日剂·此在心理｜12.25 圣诞热红酒奇幻夜</title>
+  <meta name="description" content="12月25日晚7点，在杭州市丰潭路257号「日剂·此在心理」，热红酒交换礼物 · 姜饼屋DIY · 四部圣诞老电影。" />
+  <meta property="og:title" content="日剂·此在心理｜12.25 圣诞热红酒奇幻夜" />
+  <meta property="og:description" content="轻启请柬，进来喝杯热的。热红酒 · 姜饼屋 · 《真爱至上》《时空恋旅人》《小鬼当家》《绿毛怪格林奇》" />
+  <meta property="og:image" content="assets/art/couture_lace_envelope.jpg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="locked">
 
-  <!-- Discreet floating editorial audio control (appears after door opens) -->
+  <!-- Discreet floating editorial audio control -->
   <button id="audioToggle" class="audio-toggle hidden" aria-label="切换背景音乐">
     <span class="audio-bars"><i></i><i></i><i></i></span>
     <span class="audio-label">暖灯声景</span>
   </button>
 
   <!-- =========================================================
-       ACT 0 · FULL-BLEED WATERCOLOR DOOR OPENING (3D TWIN DOORS)
+       ACT 0 · HAUTE-COUTURE BURGUNDY LACE ENVELOPE COVER
        ========================================================= -->
-  <section id="doorOverlay" class="door-overlay" aria-label="推开冬夜木门">
-    <div id="doorStage" class="door-stage">
-      <div class="art-lock">
-        <img class="storefront-base" src="assets/art/storefront_night.jpg" alt="日剂·此在心理 冬夜手绘门面" />
+  <section id="doorOverlay" class="door-overlay" aria-label="轻启圣诞请柬">
+    <div id="doorStage" class="couture-stage" role="button" tabindex="0">
+      <div class="couture-art-wrap">
+        <img class="couture-bg" src="assets/art/couture_lace_envelope.jpg" alt="日剂·此在心理 暗酒红蕾丝信封请柬" />
 
-        <!-- Warm interior glow revealed when doors physically swing open -->
-        <div class="doorway-aperture">
-          <img class="aperture-preview" src="assets/photos/mood_cheers.jpg" alt="" />
-          <div class="aperture-glow"></div>
+        <!-- Whisper-thin burgundy serif typography typeset onto the sheer white lace -->
+        <div class="lace-copy">
+          <p class="lace-en">YOU'RE INVITED · 25 DECEMBER</p>
+          <p class="lace-sub">19:00 · 杭州市丰潭路257号</p>
+          <h1 class="lace-title">圣诞热红酒奇幻夜</h1>
+          <p class="lace-poetic">a quiet corner of warmth,<br>waiting for you.</p>
         </div>
 
-        <!-- Exact 3D Twin Wooden Door Leaves cropped from storefront_night.jpg -->
-        <div class="door-frame-3d" id="doorTrigger" role="button" tabindex="0" aria-label="轻推双开木门">
-          <div class="door-leaf door-left">
-            <img src="assets/art/door_left.jpg" alt="" />
-          </div>
-          <div class="door-leaf door-right">
-            <img src="assets/art/door_right.jpg" alt="" />
-          </div>
-        </div>
-
-        <!-- Subtle handwritten awning inscription -->
-        <div class="awning-script">RIJI · 12.25</div>
+        <!-- Subtle blind-debossed letterpress RIJI on the ivory cotton envelope flap -->
+        <div class="envelope-deboss" aria-hidden="true">R I J I</div>
       </div>
 
-      <!-- Delicate animated falling winter snow -->
-      <canvas id="snowCanvas" class="snow-canvas"></canvas>
-
-      <!-- Top & Bottom gradient veils for effortless editorial legibility -->
-      <div class="door-veil-top"></div>
-      <div class="door-veil-bot"></div>
-
-      <header class="door-header">
-        <p class="door-en">Not your ordinary Christmas night</p>
-        <h1 class="door-cn">日剂 · 此在心理</h1>
-      </header>
-
-      <footer class="door-footer" id="doorBtn">
-        <p class="door-cta">轻推木门 · 进来喝杯热的 <span class="arrow-pulse">→</span></p>
-        <p class="door-meta">DECEMBER 25 · 19:00 · 杭州丰潭路257号</p>
+      <footer class="couture-footer" id="doorBtn">
+        <p class="couture-cta">轻启请柬 · 步入 12.25 的暖夜 <span class="arrow-pulse">→</span></p>
+        <p class="couture-brand">日剂 · 此在心理 · EXISTENCE PSYCHOLOGY</p>
       </footer>
     </div>
   </section>
@@ -87,7 +67,7 @@
       </div>
     </section>
 
-    <!-- ACT 2 · GIFT I & II (FULL-BLEED MACRO SENSORY FLOW, ZERO BORDERS) -->
+    <!-- ACT 2 · GIFT I & II (FULL-BLEED MACRO SENSORY FLOW) -->
     <section class="act-gift-full reveal">
       <div class="gift-bleed">
         <img src="assets/photos/mood_spices.jpg" alt="血橙肉桂八角香料热红酒微距" />
@@ -118,20 +98,66 @@
       </div>
     </section>
 
-    <!-- ACT 3 · GIFT III & REAL CAFE CINEMA SPREAD (ZERO POLAROID BOXES) -->
+    <!-- ACT 3A · 35MM ANALOG FILM CONTACT SHEET FOR THE 4 CHRISTMAS MOVIES -->
+    <section class="act-movies reveal">
+      <div class="movies-head">
+        <p class="mv-mono">PART III · 35MM CHRISTMAS SCREENING</p>
+        <h3 class="mv-title">四部经典的圣诞老电影</h3>
+        <p class="mv-lead">
+          夜深了，窝在「圣诞剧场」里。手边是备好的圣诞小食与热饮，屏幕里是这四部百看不厌的冬日胶片，身边是此刻真实的陪伴。
+        </p>
+      </div>
+
+      <!-- Airy, borderless 35mm analog film scatter collage (inspired by HP5/Kodak contact sheet!) -->
+      <div class="film-collage">
+        <div class="film-row row-1">
+          <figure class="film-item f-1 cs-cell" data-full="assets/movies/film_love_actually.jpg" data-cap="《真爱至上》Love Actually (2003) · 圣诞夜最温暖的群像告白，爱其实无处不在。">
+            <img src="assets/movies/film_love_actually.jpg" alt="真爱至上 35mm 胶片海报" />
+            <figcaption class="film-mono">01 / 真爱至上</figcaption>
+          </figure>
+          <div class="film-note-col">
+            <p class="mono-stamp">25.12.2026</p>
+            <p class="mono-sub">HP5 PLUS<br>KODAK 400<br>RIJI CINEMA</p>
+          </div>
+        </div>
+
+        <div class="film-row row-2">
+          <div class="film-note-col left-align">
+            <p class="mono-stamp">4 FILMS</p>
+            <p class="mono-sub">I feel warmth<br>in December</p>
+          </div>
+          <figure class="film-item f-2 cs-cell" data-full="assets/movies/film_grinch.jpg" data-cap="《绿毛怪格林奇》How the Grinch Stole Christmas · 就算讨厌过节的怪脾气，也会被圣诞夜的小小善意融化。">
+            <img src="assets/movies/film_grinch.jpg" alt="绿毛怪格林奇 35mm 胶片海报" />
+            <figcaption class="film-mono">02 / 绿毛怪格林奇</figcaption>
+          </figure>
+        </div>
+
+        <div class="film-row row-3">
+          <figure class="film-item f-3 cs-cell" data-full="assets/movies/film_about_time.jpg" data-cap="《时空恋旅人》About Time (2013) · 像重来一次那样，认真度过每一个普通却发光的夜晚。">
+            <img src="assets/movies/film_about_time.jpg" alt="时空恋旅人 35mm 胶片海报" />
+            <figcaption class="film-mono">03 / 时空恋旅人</figcaption>
+          </figure>
+          <figure class="film-item f-4 cs-cell" data-full="assets/movies/film_home_alone.jpg" data-cap="《小鬼当家》Home Alone (1990) · 圣诞夜最放肆的童年大笑，把一整年的紧绷都笑散。">
+            <img src="assets/movies/film_home_alone.jpg" alt="小鬼当家 35mm 胶片海报" />
+            <figcaption class="film-mono">04 / 小鬼当家</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p class="mv-tap-hint">轻点任意一张 35mm 胶片查看放映手记</p>
+    </section>
+
+    <!-- ACT 3B · REAL CAFE CINEMA SPREAD -->
     <section class="act-cinema reveal">
       <div class="cinema-hero">
         <img src="assets/photos/cafe_marshall.jpg" alt="日剂此在心理胡桃木吧台与Marshall音箱" />
         <div class="cinema-fade"></div>
-        <span class="cinema-corner-en">III. Christmas Cinema &amp; Space</span>
+        <span class="cinema-corner-en">Inside RIJI · Hangzhou</span>
       </div>
 
       <div class="cinema-editorial">
-        <p class="cinema-roman">PART III · THE WARMTH OF COMPANY</p>
-        <h3 class="cinema-title">一部温暖的圣诞电影</h3>
-        <p class="cinema-body">
-          夜深了，窝在「圣诞剧场」里看一部经典电影。手边是提供好的圣诞小食与饮品，Marshall 音箱里淌着低缓的旋律，屏幕里是别人的故事，身边是此刻真实的陪伴。
-        </p>
+        <p class="cinema-roman">THE SPACE · 丰潭路 257 号</p>
+        <h3 class="cinema-title">胡桃木、暖灯与真实陪伴</h3>
 
         <div class="cinema-facts">
           <div>
@@ -140,7 +166,7 @@
           </div>
           <div>
             <span class="fact-k">门票</span>
-            <span class="fact-v">¥128 / 人（酒饮 · 全套DIY · 小食 · 电影全含）</span>
+            <span class="fact-v">¥128 / 人（热红酒 · 姜饼屋全套 · 小食 · 电影）</span>
           </div>
           <div>
             <span class="fact-k">席位</span>
@@ -149,10 +175,9 @@
         </div>
       </div>
 
-      <!-- Edge-to-edge real cafe cinema contact sheet (tap any frame to inspect) -->
       <div class="contact-sheet-head">
         <span>今晚等你推开的真实角落</span>
-        <span class="cs-en">RIJI · HANGZHOU · 轻点看大图</span>
+        <span class="cs-en">RIJI · 轻点看大图</span>
       </div>
       <div class="contact-sheet">
         <figure class="cs-cell cs-wide" data-full="assets/photos/cafe_gathering.jpg" data-cap="暖黄折纸灯下，和同频的人围坐夜话">
@@ -174,7 +199,7 @@
       </div>
     </section>
 
-    <!-- ACT 4 · DEEP CLARET VELVET × BESPOKE FRENCH WINE LABEL (EMOTIONAL SOOTHING + VIRAL SHARE) -->
+    <!-- ACT 4 · DEEP CLARET VELVET × BESPOKE FRENCH WINE LABEL -->
     <section class="act-label reveal" id="wineLabelSection">
       <div class="label-intro">
         <p class="label-en">Cuvée de Noël · 2026</p>
@@ -184,7 +209,6 @@
         </p>
       </div>
 
-      <!-- Borderless hairline form (ZERO rounded UI boxes!) -->
       <div class="label-controls">
         <div class="name-line">
           <label for="guestName">酿给</label>
@@ -203,7 +227,6 @@
         </button>
       </div>
 
-      <!-- Crisp rendered 3:4 Retina Wine Label Image (Long-press directly in WeChat to save/share!) -->
       <div class="label-preview-wrap">
         <img id="wineLabelImg" class="wine-label-img" alt="日剂此在心理 圣诞夜限定私酿酒标" />
         <p class="save-hint">微信内直接长按上方酒标图即可保存至相册，或转发朋友圈 / 邀约搭子</p>
@@ -245,7 +268,7 @@
     </section>
   </main>
 
-  <!-- Full-screen Lightbox for Real Café Photos -->
+  <!-- Full-screen Lightbox for 35mm Film Posters & Real Café Photos -->
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
     <button id="lbClose" class="lb-close" aria-label="关闭大图">✕</button>
     <img id="lbImg" src="" alt="" />
